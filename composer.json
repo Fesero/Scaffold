@@ -1,0 +1,15 @@
+{
+    "name": "fesero/bitrix-module-scaffold",
+    "description": "CLI scaffold generator for Bitrix modules",
+    "type": "project",
+    "require": {
+      "php": ">=8.2"
+    },
+    "autoload": {
+      "psr-4": {
+        "Scaffold\\": "src/"
+      }
+    },
+    "bin": ["bin/scaffold.php"]
+  }
+  
